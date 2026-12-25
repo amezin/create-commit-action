@@ -43538,7 +43538,7 @@ function octokit_getOctokit(token, options, ...additionalPlugins) {
 }
 
 ;// ./package.json
-const package_namespaceObject = /*#__PURE__*/JSON.parse('{"UU":"@amezin/create-commit-action","rE":"2.0.6"}');
+const package_namespaceObject = /*#__PURE__*/JSON.parse('{"UU":"@amezin/create-commit-action","rE":"2.0.7"}');
 ;// ./src/main.ts
 
 
